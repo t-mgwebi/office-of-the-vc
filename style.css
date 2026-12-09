@@ -1,12 +1,11 @@
-/* Prof Thandi Mgwebi | Professional website styles */
 :root{
-    --river:#551516;      /* Ochre Oxide: primary brand colour */
-    --river-2:#6A1F20;   /* Ochre Oxide, lifted */
-    --ochre:#CB892C;      /* Ochre Yellow (Umthoba): accent */
-    --stone:#E2E7E8;      /* Ochre iKota: primary brand colour */
+    --river:#551516;      
+    --river-2:#6A1F20;   
+    --ochre:#CB892C;      
+    --stone:#E2E7E8;      
     --paper:#FFFFFF;
     --ink:#1F1A1B;
-    --sage:#5E5A5C;       /* secondary text */
+    --sage:#5E5A5C;       
     --line:#CBD2D4;
     --serif:"Literata", Georgia, serif;
     --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -103,7 +102,7 @@
     @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
   }
 
-  /* Career path */
+
   .journey{background:var(--paper)}
   .track{position:relative;margin-top:24px}
   ol.stations{position:relative}
@@ -507,3 +506,5 @@ dialog#post h2{margin:0 0 18px;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.
   .v-prins{grid-template-columns:1fr}
   .v-pris{grid-template-columns:1fr}
 }
+
+.post-card[hidden]{display:none}
