@@ -21,11 +21,19 @@
      kicker:"Transformation",
      body:"<p>As founding Executive Director of the transformed SARChI and Centres of Excellence programme at the NRF, Prof Mgwebi championed changes that led to the ministerial appointment of 42 women researchers to research chairs, an initiative known as SARChI 42.</p><p>She is recognised for championing gender inclusion and capacity development in South African research, and for growing the next generation of researchers.</p>",
      facts:[["SARChI 42","42 research chairs awarded to women researchers"],["Director of Human Capital Development","National Research Foundation"]]},
-    {tone:"", title:"Science diplomacy", teaser:"From the UN in New York and Brussels to Hong Kong, connecting African research to the world.",
+    {tone:"", title:"Science diplomacy", teaser:"Partnerships that connect South African research to the world.",
      kicker:"Global partnerships",
-     body:"<p>Prof Mgwebi is known for her work in science diplomacy. At the NRF she led partnerships with Fulbright, the British Council and the Newton Fund, and later returned as Group Executive for Business Advancement and Global Partnerships.</p><p>She was the founding Director of the Southern African Systems Analysis Centre (SASAC), a partnership with the International Institute for Applied Systems Analysis (IIASA). She has been active in networks such as RUFORUM and SASUF, and serves on the Leadership Council of the South African chapter of the UN Sustainable Development Solutions Network (SDSN).</p><p>She has represented South Africa on the global stage, including at the United Nations in New York and Brussels. In May 2024 she spoke for the NRF at the ninth UN Multi-stakeholder Forum on Science, Technology and Innovation for the SDGs at UN Headquarters in New York, and in September 2024 she led the NRF delegation to the UN Science Summit, held alongside the 79th UN General Assembly, with sessions on reciprocity in research collaboration, women in science and African science leadership.</p><p>In August 2026 she delivered a keynote at the 12th World Sustainability Forum in Hong Kong.</p>",
-     facts:[["United Nations","Sessions in New York and Brussels, including the STI Forum (2024) and the UN Science Summit (2024)"],["Keynote speaker","12th World Sustainability Forum, Hong Kong, August 2026"],["Founding Director","Southern African Systems Analysis Centre, with IIASA"],["Leadership Council member","SDSN South Africa, UN Sustainable Development Solutions Network"],["Council member since 2017","African Institute for Mathematical Sciences"]]},
-    {tone:"dark", title:"Coming home", teaser:"Eastern Cape born, and back where her studies began.",
+     body:"<p>Prof Mgwebi is known for her work in science diplomacy. At the NRF she led partnerships with Fulbright, the British Council and the Newton Fund, and later returned as Group Executive for Business Advancement and Global Partnerships.</p><p>She was the founding Director of the Southern African Systems Analysis Centre (SASAC), a partnership with the International Institute for Applied Systems Analysis (IIASA). She has been active in networks such as RUFORUM and SASUF, and serves on the Leadership Council of the South African chapter of the UN Sustainable Development Solutions Network (SDSN).</p>",
+     facts:[["Founding Director","Southern African Systems Analysis Centre, with IIASA"],["Leadership Council member","SDSN South Africa, UN Sustainable Development Solutions Network"],["Council member since 2017","African Institute for Mathematical Sciences"]]},
+    {tone:"gold", title:"On the global stage", teaser:"At the United Nations in New York and Brussels, carrying an African voice to the world.",
+     kicker:"International engagements",
+     body:"<p>Prof Mgwebi has represented South African science and higher education on the global stage, including at the United Nations in New York and Brussels.</p><p>In May 2024 she spoke for the National Research Foundation at the ninth UN Multi-stakeholder Forum on Science, Technology and Innovation for the SDGs at UN Headquarters in New York. In September 2024 she led the NRF delegation to the UN Science Summit, held alongside the 79th UN General Assembly, with sessions on reciprocity in research collaboration, women in science and African science leadership.</p>",
+     facts:[["New York, May 2024","9th UN STI Forum, UN Headquarters"],["New York, September 2024","UN Science Summit, alongside the 79th UN General Assembly"],["Brussels","United Nations engagements"]],},
+    {tone:"dark", title:"Keynote in Hong Kong", teaser:"Why place-based universities matter for the planet's future.",
+     kicker:"12th World Sustainability Forum",
+     body:"<p>At the 12th World Sustainability Forum (WSF-12) in Hong Kong, held from 21 to 24 August 2026, Prof Mgwebi delivered the keynote address &ldquo;Sustainability from the margins: Why place-based universities matter for the planet&rsquo;s future&rdquo;.</p><p>Her address highlighted how place-based universities drive inclusive sustainability and bring vital regional perspectives into global sustainability conversations.</p><p>The forum was organised by MDPI&rsquo;s <em>Sustainability</em> journal under the theme &ldquo;Innovative Pathways for Sustainable, Resilient Cities and a Greener Planet&rdquo;.</p>",
+     facts:[["Keynote","&ldquo;Sustainability from the margins: Why place-based universities matter for the planet&rsquo;s future&rdquo;"],["Event","12th World Sustainability Forum (WSF-12), organised by MDPI&rsquo;s <em>Sustainability</em> journal"],["Theme","Innovative Pathways for Sustainable, Resilient Cities and a Greener Planet"],["Dates and place","21&ndash;24 August 2026, Hong Kong, China"]]},
+    {tone:"", title:"Coming home", teaser:"Eastern Cape born, and back where her studies began.",
      kicker:"Homecoming",
      body:"<p>Born in the Eastern Cape, Prof Mgwebi took her first degree at the University of Transkei. In 2005 it merged with Border Technikon and Eastern Cape Technikon to form iYunivesithi Walter Sisulu.</p><p>On 1 January 2026 she returned as the university's Vice-Chancellor and Principal, succeeding Professor Rushiella Songca. In April 2026 the community of Ntabankulu held a homecoming celebration to welcome her.</p>",
      facts:[["Took office","1 January 2026"],["Homecoming celebration","Ntabankulu, 25 April 2026"]]},
@@ -80,6 +88,8 @@
     start();
   })();
 
+
+/* Her first year: photo lightbox */
 (function(){
   var btns=[].slice.call(document.querySelectorAll('.m-photo')),lb=document.getElementById('lightbox');
   if(!btns.length||!lb)return;
@@ -95,7 +105,7 @@
   lb.addEventListener('close',function(){if(opener)opener.focus()});
 })();
 
-
+/* The Office: key areas of work tabs */
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.o-tab'));
   if(!tabs.length)return;
@@ -116,7 +126,7 @@
   });
 })();
 
-
+/* From the VC's desk: builds the blog from posts.js */
 (function(){
   var grid=document.getElementById('blog-grid'); if(!grid)return;
   var posts=(window.VC_POSTS||[]).slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
