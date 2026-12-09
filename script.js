@@ -1,7 +1,4 @@
-//* Prof Thandi Mgwebi | Professional website scripts */
-
-// Draw the career line once, when it first comes into view
-  (function(){
+(function(){
     var t=document.getElementById('track');
     if(!('IntersectionObserver' in window)){t.classList.add('go');return;}
     var io=new IntersectionObserver(function(e){
@@ -24,18 +21,18 @@
      kicker:"Transformation",
      body:"<p>As founding Executive Director of the transformed SARChI and Centres of Excellence programme at the NRF, Prof Mgwebi championed changes that led to the ministerial appointment of 42 women researchers to research chairs, an initiative known as SARChI 42.</p><p>She is recognised for championing gender inclusion and capacity development in South African research, and for growing the next generation of researchers.</p>",
      facts:[["SARChI 42","42 research chairs awarded to women researchers"],["Director of Human Capital Development","National Research Foundation"]]},
-    {tone:"", title:"Science diplomacy", teaser:"Partnerships that connect South African research to the world.",
+    {tone:"", title:"Science diplomacy", teaser:"From the UN in New York and Brussels to Hong Kong, connecting African research to the world.",
      kicker:"Global partnerships",
-     body:"<p>Prof Mgwebi is known for her work in science diplomacy. At the NRF she led partnerships with Fulbright, the British Council and the Newton Fund, and later returned as Group Executive for Business Advancement and Global Partnerships.</p><p>She was the founding Director of the Southern African Systems Analysis Centre (SASAC), a partnership with the International Institute for Applied Systems Analysis (IIASA). She has been active in networks such as RUFORUM and SASUF, and serves on the Leadership Council of the South African chapter of the UN Sustainable Development Solutions Network (SDSN).</p>",
-     facts:[["Founding Director","Southern African Systems Analysis Centre, with IIASA"],["Leadership Council member","SDSN South Africa, UN Sustainable Development Solutions Network"],["Council member since 2017","African Institute for Mathematical Sciences"]]},
+     body:"<p>Prof Mgwebi is known for her work in science diplomacy. At the NRF she led partnerships with Fulbright, the British Council and the Newton Fund, and later returned as Group Executive for Business Advancement and Global Partnerships.</p><p>She was the founding Director of the Southern African Systems Analysis Centre (SASAC), a partnership with the International Institute for Applied Systems Analysis (IIASA). She has been active in networks such as RUFORUM and SASUF, and serves on the Leadership Council of the South African chapter of the UN Sustainable Development Solutions Network (SDSN).</p><p>She has represented South Africa on the global stage, including at the United Nations in New York and Brussels. In May 2024 she spoke for the NRF at the ninth UN Multi-stakeholder Forum on Science, Technology and Innovation for the SDGs at UN Headquarters in New York, and in September 2024 she led the NRF delegation to the UN Science Summit, held alongside the 79th UN General Assembly, with sessions on reciprocity in research collaboration, women in science and African science leadership.</p><p>In August 2026 she delivered a keynote at the 12th World Sustainability Forum in Hong Kong.</p>",
+     facts:[["United Nations","Sessions in New York and Brussels, including the STI Forum (2024) and the UN Science Summit (2024)"],["Keynote speaker","12th World Sustainability Forum, Hong Kong, August 2026"],["Founding Director","Southern African Systems Analysis Centre, with IIASA"],["Leadership Council member","SDSN South Africa, UN Sustainable Development Solutions Network"],["Council member since 2017","African Institute for Mathematical Sciences"]]},
     {tone:"dark", title:"Coming home", teaser:"Eastern Cape born, and back where her studies began.",
      kicker:"Homecoming",
      body:"<p>Born in the Eastern Cape, Prof Mgwebi took her first degree at the University of Transkei. In 2005 it merged with Border Technikon and Eastern Cape Technikon to form iYunivesithi Walter Sisulu.</p><p>On 1 January 2026 she returned as the university's Vice-Chancellor and Principal, succeeding Professor Rushiella Songca. In April 2026 the community of Ntabankulu held a homecoming celebration to welcome her.</p>",
      facts:[["Took office","1 January 2026"],["Homecoming celebration","Ntabankulu, 25 April 2026"]]},
     {tone:"gold", title:"Leading Walter Sisulu", teaser:"Shaping a university of the future for the Eastern Cape.",
      kicker:"Vice-Chancellor and Principal",
-     body:"<p>In her 2026 Academic Opening Address, Prof Mgwebi acknowledged students first and reaffirmed the university's core values: integrity, excellence, respect and Ubuntu.</p><p>Her priorities for the university include strengthening governance, advancing student success and graduate employability, expanding research and innovation, supporting digital transformation, and building strategic partnerships that contribute to social and economic development.</p><p>In 2026 the university unveiled a new identity tied to its Vision 2030 and its &ldquo;University of the Future&rdquo; model, alongside a new Artificial Intelligence Centre and the University Town model.</p><blockquote>&ldquo;A signature of a university that is transforming, modernising, and positioning itself for greater impact.&rdquo;</blockquote>",
-     facts:[["Priorities","Governance, student success and employability, research and innovation, digital transformation, and partnerships"],["Core values","Integrity, excellence, respect and Ubuntu"],["Strategy","Vision 2030 and the University of the Future model"]]}
+     body:"<p>In her 2026 Academic Opening Address, Prof Mgwebi acknowledged students first and reaffirmed the university's core values: integrity, excellence, respect and Ubuntu.</p><p>Her priorities for the university include strengthening governance, advancing student success and graduate employability, expanding research and innovation, supporting digital transformation, and building strategic partnerships that contribute to social and economic development.</p><p>In 2026 the university unveiled a new identity tied to its &ldquo;University of the Future&rdquo; model, alongside a new Artificial Intelligence Centre and the University Town model.</p><blockquote>&ldquo;A signature of a university that is transforming, modernising, and positioning itself for greater impact.&rdquo;</blockquote>",
+     facts:[["Priorities","Governance, student success and employability, research and innovation, digital transformation, and partnerships"],["Core values","Integrity, excellence, respect and Ubuntu"],["Strategy","Vision 2040+ and the University of the Future model"]]}
   ];
   var wrap=document.getElementById('cards'), dlg=document.getElementById('story'), cur=0;
   stories.forEach(function(s,i){
@@ -83,8 +80,6 @@
     start();
   })();
 
-
-/* Her first year: photo lightbox */
 (function(){
   var btns=[].slice.call(document.querySelectorAll('.m-photo')),lb=document.getElementById('lightbox');
   if(!btns.length||!lb)return;
@@ -100,7 +95,7 @@
   lb.addEventListener('close',function(){if(opener)opener.focus()});
 })();
 
-/* The Office: key areas of work tabs */
+
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.o-tab'));
   if(!tabs.length)return;
@@ -121,7 +116,7 @@
   });
 })();
 
-/* From the VC's desk: builds the blog from posts.js */
+
 (function(){
   var grid=document.getElementById('blog-grid'); if(!grid)return;
   var posts=(window.VC_POSTS||[]).slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
@@ -131,16 +126,19 @@
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
   if(!posts.length){document.getElementById('blog-empty').hidden=false;return;}
   posts.forEach(function(p,i){
-    var b=el('button','post-card'+(i===0?' feature':''));b.type='button';b.setAttribute('aria-haspopup','dialog');
+    var direct=!!p.link, b;
+    if(direct){b=el('a','post-card'+(i===0?' feature':''));b.href=p.link;b.target='_blank';b.rel='noopener';}
+    else{b=el('button','post-card'+(i===0?' feature':''));b.type='button';b.setAttribute('aria-haspopup','dialog');}
     if(i>=SHOW)b.hidden=true;
     if(p.image){var im=el('img','pc-img');im.src='images/'+p.image;im.alt='';im.loading='lazy';b.appendChild(im);}
     var bd=el('div','pc-body');
     bd.appendChild(el('span','pc-date',fmt(p.date)));
     bd.appendChild(el('span','pc-title',p.title));
     bd.appendChild(el('span','pc-sum',p.summary));
-    bd.appendChild(el('span','pc-read','Read the post'));
+    bd.appendChild(el('span','pc-read',direct?(/linkedin\.com|lnkd\.in/.test(p.link)?'Read on LinkedIn':'Read the full story'):'Read the post'));
+    if(direct)bd.appendChild(el('span','sr-only',' (opens in a new tab)'));
     b.appendChild(bd);
-    b.addEventListener('click',function(){open(p,b)});
+    if(!direct)b.addEventListener('click',function(){open(p,b)});
     grid.appendChild(b);
   });
   if(posts.length>SHOW){more.hidden=false;more.addEventListener('click',function(){
@@ -154,7 +152,7 @@
     var body=document.getElementById('post-body');body.innerHTML='';
     (p.body||[]).forEach(function(t){body.appendChild(el('p',null,t))});
     var ln=document.getElementById('post-link');
-    if(p.link){ln.href=p.link;ln.hidden=false;ln.firstChild.nodeValue=/linkedin\.com/.test(p.link)?'Read on LinkedIn':'Read the full story';}else{ln.hidden=true;}
+    if(p.link){ln.href=p.link;ln.hidden=false;ln.firstChild.nodeValue=/linkedin\.com|lnkd\.in/.test(p.link)?'Read on LinkedIn':'Read the full story';}else{ln.hidden=true;}
     dlg.scrollTop=0; dlg.showModal?dlg.showModal():dlg.setAttribute('open','');
   }
   function close(){dlg.close?dlg.close():dlg.removeAttribute('open')}
